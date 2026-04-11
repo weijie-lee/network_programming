@@ -1,0 +1,30 @@
+# Build artifacts
+*/bin/
+*/obj/
+*.o
+*.a
+*.so
+*.out
+
+# Data files generated at runtime
+*.dat
+contacts.dat
+
+# Editor and IDE files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug files
+core
+core.*
+vgcore.*
+
+# Claude config (not needed in repo)
+.claude/

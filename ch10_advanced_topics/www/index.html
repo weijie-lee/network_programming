@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sendfile() Test Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>sendfile() Zero-Copy File Server</h1>
+        <p>This page was served using Linux <code>sendfile()</code> system call.</p>
+
+        <h2>How sendfile() Works</h2>
+        <p>The <code>sendfile()</code> syscall transfers data directly from a file
+           descriptor to a socket in kernel space, without copying data to user space.</p>
+
+        <h3>Traditional approach (4 copies):</h3>
+        <ol>
+            <li>Disk &rarr; Kernel page cache (DMA copy)</li>
+            <li>Kernel page cache &rarr; User buffer (CPU copy)</li>
+            <li>User buffer &rarr; Socket buffer (CPU copy)</li>
+            <li>Socket buffer &rarr; NIC (DMA copy)</li>
+        </ol>
+
+        <h3>sendfile() approach (2 copies):</h3>
+        <ol>
+            <li>Disk &rarr; Kernel page cache (DMA copy)</li>
+            <li>Kernel page cache &rarr; Socket buffer &rarr; NIC (DMA/CPU copy)</li>
+        </ol>
+
+        <h2>Test Files</h2>
+        <ul>
+            <li><a href="style.css">style.css</a> - Stylesheet</li>
+            <li><a href="test.txt">test.txt</a> - Plain text file</li>
+        </ul>
+
+        <p class="footer">Chapter 10: Advanced Topics - Network Programming</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+This is a plain text file served by the HTTP server.
+
+It demonstrates that the server correctly identifies the MIME type
+for .txt files as "text/plain" and sets the Content-Length header
+to match the actual file size.
+
+HTTP/1.1 is a text-based protocol where:
+- Requests consist of a request line, headers, and optional body
+- Responses consist of a status line, headers, and optional body
+- Headers and body are separated by a blank line (CRLF CRLF)
+
+Line 1: The quick brown fox jumps over the lazy dog.
+Line 2: Pack my box with five dozen liquor jugs.
+Line 3: How vexingly quick daft zebras jump.
+
+End of file.

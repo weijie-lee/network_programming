@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 11 - HTTP Server</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the HTTP Server</h1>
+        <p>Chapter 11: HTTP Protocol &amp; Web Server</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/data.txt">Data (plain text)</a></li>
+            <li><a href="/style.css">Stylesheet</a></li>
+            <li><a href="/script.js">JavaScript</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Static File Server</h2>
+        <p>This page is served by a custom HTTP server written in C.</p>
+        <p>Features:</p>
+        <ul>
+            <li>HTTP/1.1 request parsing with state machine</li>
+            <li>Static file serving from document root</li>
+            <li>Proper MIME type detection</li>
+            <li>Keep-alive connection support</li>
+            <li>Epoll-based non-blocking I/O</li>
+            <li>Zero-copy file transfer with sendfile()</li>
+        </ul>
+    </main>
+    <footer>
+        <p>Network Programming - Chapter 11</p>
+    </footer>
+    <script src="/script.js"></script>
+</body>
+</html>

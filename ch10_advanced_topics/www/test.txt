@@ -1,0 +1,21 @@
+This is a test file for the sendfile() zero-copy demo server.
+
+The sendfile() system call is defined in <sys/sendfile.h> and has the following prototype:
+
+    ssize_t sendfile(int out_fd, int in_fd, off_t *offset, size_t count);
+
+Key characteristics:
+- Data is transferred directly in kernel space
+- No user-space buffer required
+- Fewer context switches (one syscall instead of read+write)
+- Ideal for serving static files (web servers like Nginx use this)
+
+This file contains multiple lines to verify that the entire content
+is transferred correctly via the zero-copy mechanism.
+
+Line 1: The quick brown fox jumps over the lazy dog.
+Line 2: Pack my box with five dozen liquor jugs.
+Line 3: How vexingly quick daft zebras jump.
+Line 4: The five boxing wizards jump quickly.
+
+End of test file.
