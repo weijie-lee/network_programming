@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linux 网络协议栈</title>
+  <meta name="description" content="从网卡 DMA 到 TCP 状态机、epoll、Netfilter，再到 XDP 与 DPDK 的课程。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="top">
+    <div class="top-inner">
+      <div>
+        <p class="kicker">子页面 · 内核与数据面</p>
+        <h1>Linux 网络协议栈</h1>
+      </div>
+      <div class="top-links">
+        <a class="btn" href="/">返回站点首页</a>
+        <a class="btn" href="/quant/">量化论文</a>
+        <span id="meter" class="meter">已读 0 / 0</span>
+      </div>
+    </div>
+    <nav id="tabs" class="tabs" aria-label="课程阶段"></nav>
+  </header>
+  <main id="main"></main>
+  <footer class="foot">
+    <p>课文按 Linux 6.x 主线来写。实验默认在 Ubuntu 24.04 虚拟机里做，管理口只用于 SSH，数据口和 veth 才拿来抓包。学习时直接改对应 Markdown，再重新生成这个子页面。</p>
+  </footer>
+</body>
+</html>

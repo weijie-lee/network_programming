@@ -1,0 +1,6 @@
+在站点首页导航里，紧挨「量化论文」加一页子界面：
+
+<a class="tab" href="/network_stack/">网络协议栈</a>
+
+把本目录的 network_stack/ 放到和 quant/ 同一层静态根目录。
+页面地址是 http://39.107.60.135:8000/network_stack/
